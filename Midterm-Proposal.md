@@ -40,11 +40,17 @@ The risks with both API, is integration with C++ and ROS indigo.
 Deliverables:
 Arduino Robot that changes color based on audio input.
 
+
+
 Risk:
 
 Timespan of developing hardware and software component. This will be mitigated by developing code that will output textual indicators of audio input if there isn’t time for hardware integration. 
 
 Integration of third party libraries. This will be mitigated with early best effort prototypes with simple examples to see if the libraries can be used in a cohesive manner. 
+
+
+
+
 
 
 
