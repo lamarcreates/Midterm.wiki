@@ -1,2 +1,8 @@
 ## Planned Features
-Voice Activation
+- Voice Activation
+
+- Sphinx Integration
+
+- Arduino Deployment
+
+- Raspberry Pi Deployment
