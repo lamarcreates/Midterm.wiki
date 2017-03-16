@@ -96,9 +96,13 @@ User Story:7	Write Unit test for loadwordlist for PositiveSentiment and Negative
 iteration:90478	Integrate intial Texual Input with Sentiment 							
 								
 UserStory:1	Refator getInput to accept any file location.	30 minutes	20 minutes					
+
 UserStory:2	Refator getInput to accept user input or file input	30 minutes	20 minutes					
+
 UserStory:3	Correct Error with program only running once	1 hour	2 hours					
+
 UserStory:4	correct all cppcheck, cpplint errors	15 minutes	10 minutes					
+
 UserStory:5	Write documentation for main.cpp and gui related code	20 minutes						
 								
 								
